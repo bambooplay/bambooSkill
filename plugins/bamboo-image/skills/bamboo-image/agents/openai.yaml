@@ -1,0 +1,6 @@
+interface:
+  display_name: "Bamboo Image"
+  short_description: "Generate and edit images through Bamboo Canvas"
+  default_prompt: "Use $bamboo-image to generate an image through Bamboo Canvas."
+policy:
+  allow_implicit_invocation: true

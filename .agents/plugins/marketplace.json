@@ -1,0 +1,20 @@
+{
+  "name": "zhuziplay-internal",
+  "interface": {
+    "displayName": "Zhuziplay Internal"
+  },
+  "plugins": [
+    {
+      "name": "bamboo-image",
+      "source": {
+        "source": "local",
+        "path": "./plugins/bamboo-image"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

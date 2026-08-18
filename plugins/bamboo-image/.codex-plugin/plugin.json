@@ -1,0 +1,25 @@
+{
+  "name": "bamboo-image",
+  "version": "1.0.0",
+  "description": "Generate and edit images with the Zhuziplay Bamboo Canvas service.",
+  "author": {
+    "name": "Zhuziplay"
+  },
+  "repository": "https://gitlab.zhuziplay.com/skill/bambooskill.git",
+  "keywords": ["bamboo", "canvas", "image-generation", "image-editing"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Bamboo Image",
+    "shortDescription": "Generate and edit images with Bamboo Canvas.",
+    "longDescription": "Submit Bamboo Canvas image generation and editing tasks, upload local references, wait for completion, and download the results from Codex.",
+    "developerName": "Zhuziplay",
+    "category": "Productivity",
+    "capabilities": ["Image generation", "Image editing"],
+    "defaultPrompt": [
+      "用 Bamboo Canvas 生成一张图片",
+      "用 Bamboo Canvas 编辑这张图片",
+      "配置 Bamboo Canvas API Key"
+    ],
+    "brandColor": "#13A36F"
+  }
+}
