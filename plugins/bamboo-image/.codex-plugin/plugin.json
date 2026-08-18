@@ -1,6 +1,6 @@
 {
   "name": "bamboo-image",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Generate and edit images with the Zhuziplay Bamboo Canvas service.",
   "author": {
     "name": "Zhuziplay"
@@ -20,6 +20,8 @@
       "用 Bamboo Canvas 编辑这张图片",
       "配置 Bamboo Canvas API Key"
     ],
-    "brandColor": "#13A36F"
+    "brandColor": "#13A36F",
+    "composerIcon": "./assets/canvas.png",
+    "logo": "./assets/canvas.png"
   }
 }
