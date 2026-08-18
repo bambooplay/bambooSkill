@@ -1,7 +1,7 @@
 {
-  "name": "zhuziplay-internal",
+  "name": "bamboo-internal",
   "interface": {
-    "displayName": "Zhuziplay Internal"
+    "displayName": "Bamboo Internal"
   },
   "plugins": [
     {

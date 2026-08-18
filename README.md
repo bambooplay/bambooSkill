@@ -18,7 +18,7 @@ codex plugin marketplace add \
   https://gitlab.zhuziplay.com/skill/bambooskill.git \
   --ref main
 
-codex plugin add bamboo-image@zhuziplay-internal
+codex plugin add bamboo-image@bamboo-internal
 ```
 
 如果公司 GitLab 使用 SSH 认证，也可以执行：
@@ -28,10 +28,19 @@ codex plugin marketplace add \
   git@gitlab.zhuziplay.com:skill/bambooskill.git \
   --ref main
 
-codex plugin add bamboo-image@zhuziplay-internal
+codex plugin add bamboo-image@bamboo-internal
 ```
 
 安装后重新打开 Codex，并新建一个任务。
+
+### 从旧市场名称迁移
+
+如果之前安装过 `zhuziplay-internal`，先移除旧插件和市场，再按上面的安装命令重新添加：
+
+```bash
+codex plugin remove bamboo-image@zhuziplay-internal
+codex plugin marketplace remove zhuziplay-internal
+```
 
 ## 配置 API Key
 
@@ -53,8 +62,8 @@ codex plugin add bamboo-image@zhuziplay-internal
 ## 更新
 
 ```bash
-codex plugin marketplace upgrade zhuziplay-internal
-codex plugin add bamboo-image@zhuziplay-internal
+codex plugin marketplace upgrade bamboo-internal
+codex plugin add bamboo-image@bamboo-internal
 ```
 
 更新后重新打开 Codex，并新建一个任务。
