@@ -52,11 +52,19 @@ codex plugin marketplace remove zhuziplay-internal
 ## 使用示例
 
 ```text
-使用 $bamboo-image 生成一张 16:9 的上海雨夜电影海报
+使用 $bamboo-image 生成一张 16:9 的上海雨夜电影海报，霓虹灯光，电影感
 ```
 
 ```text
-使用 $bamboo-image，把这张参考图改成水彩风格
+使用 $bamboo-image 生成一张 2K、1:1 的竹林熊猫插画
+```
+
+```text
+使用 $bamboo-image，把这张参考图改成水彩风格，保持人物姿势和构图不变
+```
+
+```text
+使用 $bamboo-image，删除这张商品图片的背景，输出透明背景 PNG
 ```
 
 ## 更新
