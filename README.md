@@ -52,7 +52,7 @@ codex plugin marketplace remove zhuziplay-internal
 ## 使用示例
 
 ```text
-使用 $bamboo-image 生成一张 16:9 的上海雨夜电影海报，霓虹灯光，电影感
+使用 $bamboo-image 使用 gpt-image-2 生成一张 16:9 的上海雨夜电影海报，霓虹灯光，电影感
 ```
 
 ```text
