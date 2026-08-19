@@ -56,7 +56,15 @@ codex plugin marketplace remove zhuziplay-internal
 ```
 
 ```text
-使用 $bamboo-image 生成一张 2K、1:1 的竹林熊猫插画
+使用 $bamboo-image 使用 Nanobanana 2 生成一张 2K、1:1 的竹林熊猫插画
+```
+
+```text
+使用 $bamboo-image 使用 Nano Banana 2 Lite 生成一张 16:9 的产品概念图
+```
+
+```text
+使用 $bamboo-image 使用 Nanobanana Pro 生成一张 4K、16:9 的电影概念海报
 ```
 
 ```text

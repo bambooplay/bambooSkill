@@ -2,6 +2,20 @@
 
 The frontend and backend currently recognize the following exact model IDs. Prefer the default unless the user asks for a capability that requires another model.
 
+## User-facing aliases
+
+Users may directly specify these frontend model names. Match aliases case-insensitively and accept either `Nano Banana` or `Nanobanana` spelling, then write the exact model ID into the request JSON.
+
+| User-facing alias | Exact model ID |
+| --- | --- |
+| `Nanobanana 2` (also `Nano Banana 2`) | `gemini-3.1-flash-image-preview` |
+| `Nano Banana 2 Lite` (also `Nanobanana 2 Lite`) | `gemini-3.1-flash-lite-image` |
+| `Nanobanana Pro` (also `Nano Banana Pro`) | `gemini-3-pro-image-preview` |
+
+If the requested name is not an exact model ID or one of these aliases, report that it is unsupported instead of guessing.
+
+## Exact model IDs
+
 | Model | Primary use | Request notes |
 | --- | --- | --- |
 | `gemini-3.1-flash-image-preview` | General generation and reference-image editing | Default. Supports `aspect_ratio`, `resolution`, and `thinking_level` (`off`, `minimal`, `high`). |

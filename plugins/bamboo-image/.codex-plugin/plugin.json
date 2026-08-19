@@ -1,6 +1,6 @@
 {
   "name": "bamboo-image",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Generate and edit images with the Zhuziplay Bamboo Canvas service.",
   "author": {
     "name": "Zhuziplay"
@@ -11,13 +11,13 @@
   "interface": {
     "displayName": "Bamboo Image",
     "shortDescription": "通过 Bamboo Canvas 生成、编辑和处理图片。",
-    "longDescription": "首次使用前请配置 Bamboo Canvas API Key。支持按比例和分辨率生成图片、编辑参考图、删除背景并下载结果，例如 16:9 电影海报、2K 方形插画和透明背景 PNG。",
+    "longDescription": "首次使用前请配置 Bamboo Canvas API Key。可直接指定 Nanobanana 2、Nano Banana 2 Lite 或 Nanobanana Pro，支持按比例和分辨率生成图片、编辑参考图、删除背景并下载结果。",
     "developerName": "Zhuziplay",
     "category": "Productivity",
     "capabilities": ["Image generation", "Image editing"],
     "defaultPrompt": [
       "使用 $bamboo-image 使用 gpt-image-2 生成一张 16:9 的上海雨夜电影海报，霓虹灯光，电影感",
-      "用 Bamboo Canvas 把这张图片改成水彩风格，保持人物姿势和构图不变",
+      "使用 $bamboo-image 使用 Nanobanana 2 把这张图片改成水彩风格，保持人物姿势和构图不变",
       "用 Bamboo Canvas 删除这张商品图片的背景，输出透明背景 PNG"
     ],
     "brandColor": "#13A36F",

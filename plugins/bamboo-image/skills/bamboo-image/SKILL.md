@@ -41,7 +41,7 @@ If authentication is missing, tell the user to create an API key from the Bamboo
 
 ## Prepare the request
 
-Read [references/models.md](references/models.md) when choosing a non-default model or model-specific parameters.
+Read [references/models.md](references/models.md) when choosing a non-default model or model-specific parameters. When the user directly specifies `Nanobanana 2`, `Nano Banana 2 Lite`, `Nanobanana Pro`, or a documented spacing/capitalization variant, normalize it using the alias table before creating the request. Write only the exact API model ID into the JSON. Do not ask the user to provide the ID, and do not guess unrecognized model names.
 
 Defaults:
 
