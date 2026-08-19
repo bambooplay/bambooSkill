@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Bamboo Audio">
+  <defs>
+    <linearGradient id="background" x1="84" y1="64" x2="434" y2="454" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#165F54"/>
+      <stop offset="1" stop-color="#0A2926"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="150" y1="180" x2="362" y2="336" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#C8FFE7"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="8" y="8" width="496" height="496" rx="122" fill="url(#background)"/>
+  <rect x="20" y="20" width="472" height="472" rx="110" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="8"/>
+
+  <path d="M121 278c0-91 58-158 135-158s135 67 135 158" fill="none" stroke="#E9FFF5" stroke-width="30" stroke-linecap="round"/>
+  <rect x="101" y="270" width="50" height="116" rx="25" fill="#E9FFF5"/>
+  <rect x="361" y="270" width="50" height="116" rx="25" fill="#E9FFF5"/>
+
+  <g fill="url(#wave)">
+    <rect x="162" y="239" width="24" height="70" rx="12"/>
+    <rect x="204" y="205" width="24" height="138" rx="12"/>
+    <rect x="246" y="171" width="24" height="206" rx="12"/>
+    <rect x="288" y="211" width="24" height="126" rx="12"/>
+    <rect x="330" y="245" width="24" height="58" rx="12"/>
+  </g>
+
+  <path d="M352 101c35 2 61 19 77 52-36 0-63-17-77-52Z" fill="#91F1C5"/>
+  <path d="M341 112c-5 31 3 57 25 78 12-31 4-57-25-78Z" fill="#52D49B"/>
+  <path d="M365 93c13 30 13 63 0 98" fill="none" stroke="#C8FFE7" stroke-width="8" stroke-linecap="round"/>
+</svg>

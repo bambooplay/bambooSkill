@@ -1,6 +1,9 @@
 interface:
   display_name: "Bamboo Audio"
   short_description: "Generate speech, music, and sound effects through Bamboo Canvas"
+  icon_small: "./assets/bamboo-audio.png"
+  icon_large: "./assets/bamboo-audio.png"
+  brand_color: "#13A36F"
   default_prompt: "Use $bamboo-audio to generate audio through Bamboo Canvas."
 policy:
   allow_implicit_invocation: true
