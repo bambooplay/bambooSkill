@@ -1,6 +1,6 @@
 {
   "name": "bamboo-image",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Generate and edit images with the Zhuziplay Bamboo Canvas service.",
   "author": {
     "name": "Zhuziplay"
@@ -11,7 +11,7 @@
   "interface": {
     "displayName": "Bamboo Image",
     "shortDescription": "通过 Bamboo Canvas 生成、编辑和处理图片。",
-    "longDescription": "首次使用前请配置 Bamboo Canvas API Key。可直接指定 Nanobanana 2、Nano Banana 2 Lite 或 Nanobanana Pro，支持按比例和分辨率生成图片、编辑参考图、删除背景并下载结果。",
+    "longDescription": "首次使用前请配置 Bamboo Canvas API Key。支持模型：Nanobanana 2（gemini-3.1-flash-image-preview）、Nano Banana 2 Lite（gemini-3.1-flash-lite-image）、Nanobanana Pro（gemini-3-pro-image-preview）、gpt-image-fast、gpt-image-2、seedream-v5-pro、midjourney-v7、midjourney-v82、FLUX.2-klein-9B、RMBG-2.0、Qwen-Image-Layered。支持图片生成、参考图编辑、背景移除和图层拆分，并下载全部结果。",
     "developerName": "Zhuziplay",
     "category": "Productivity",
     "capabilities": ["Image generation", "Image editing"],
