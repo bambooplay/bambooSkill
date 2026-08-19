@@ -1,0 +1,6 @@
+interface:
+  display_name: "Bamboo Audio"
+  short_description: "Generate speech, music, and sound effects through Bamboo Canvas"
+  default_prompt: "Use $bamboo-audio to generate audio through Bamboo Canvas."
+policy:
+  allow_implicit_invocation: true
