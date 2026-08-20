@@ -11,8 +11,8 @@
 
 - macOS：Apple Silicon、Intel
 - Windows：ARM64、AMD64
+- Linux：ARM64、AMD64
 - 不需要安装 Go、Python 或 Node.js
-- 暂不支持 Linux
 
 ## 安装
 
@@ -100,4 +100,4 @@ plugins/bamboo-audio/.codex-plugin/plugin.json
 plugins/bamboo-audio/skills/bamboo-audio/
 ```
 
-CLI 源码分别在各 Skill 的 `scripts/src`。修改源码后必须重新构建四个平台二进制、运行 Go 测试并重新校验 Skill。
+CLI 源码分别在各 Skill 的 `scripts/src`。修改源码后必须重新构建六个平台/架构二进制、运行 Go 测试并重新校验 Skill。

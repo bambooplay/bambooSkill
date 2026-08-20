@@ -1,6 +1,6 @@
 {
   "name": "bamboo-audio",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Generate speech, music, and sound effects with the Zhuziplay Bamboo Canvas service.",
   "author": {
     "name": "Zhuziplay"
@@ -11,7 +11,7 @@
   "interface": {
     "displayName": "Bamboo Audio",
     "shortDescription": "通过 Bamboo Canvas 生成语音、音乐和音效。",
-    "longDescription": "首次使用前请配置 Bamboo Canvas API Key。支持 index-tts 语音合成与参考音频克隆、suno-v5.5 音乐生成，以及 text-to-sound-v2 音效生成，并下载全部结果。",
+    "longDescription": "首次使用前请配置 Bamboo Canvas API Key。支持 macOS、Windows 和 Linux。支持 index-tts 语音合成与参考音频克隆、suno-v5.5 音乐生成，以及 text-to-sound-v2 音效生成，并下载全部结果。",
     "developerName": "Zhuziplay",
     "category": "Productivity",
     "capabilities": ["Speech synthesis", "Music generation", "Sound effects"],

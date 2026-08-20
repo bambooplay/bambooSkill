@@ -22,9 +22,10 @@ This Skill is self-contained. Do not tell the user to install `$bamboo-image` fi
 The user does not need Python, Go, Node.js, or a package manager. Use the launcher that matches the host:
 
 - macOS: `scripts/run.sh`
+- Linux: `scripts/run.sh`
 - Windows PowerShell: `scripts/run.ps1`
 
-The launchers select a bundled binary for macOS arm64/amd64 or Windows arm64/amd64. If the current OS or CPU is unsupported, report it instead of trying to install a runtime.
+The launchers select a bundled binary for macOS, Linux, or Windows on arm64/amd64. If the current OS or CPU is unsupported, report it instead of trying to install a runtime.
 
 ## Authentication
 
@@ -33,7 +34,7 @@ The CLI accepts only Bamboo Canvas API keys beginning with `sk-bamboo-`. It read
 When the user explicitly invokes `$bamboo-audio` and supplies an API key or asks to configure one:
 
 1. Do not quote, summarize, or otherwise repeat the key.
-2. Start `scripts/run.sh auth set-key` on macOS or `scripts/run.ps1 auth set-key` on Windows without putting the key in the command or environment. Use a non-TTY process and deliver the key plus a newline through standard input so it cannot appear in the process list or terminal echo.
+2. Start `scripts/run.sh auth set-key` on macOS/Linux or `scripts/run.ps1 auth set-key` on Windows without putting the key in the command or environment. Use a non-TTY process and deliver the key plus a newline through standard input so it cannot appear in the process list or terminal echo.
 3. Report only that configuration succeeded and where it was stored. Remind the user once that the original key remains in the chat history.
 4. If the same message also requests an audio task, continue with that one authorized task after configuration.
 
@@ -166,4 +167,4 @@ If generation times out after a task ID is known, resume with `query` instead of
 
 ## Maintenance
 
-Source code is in `scripts/src`. Rebuild all four binaries after changing it, then run the Go tests and validate this Skill. End-user execution must continue to work without a locally installed runtime.
+Source code is in `scripts/src`. Rebuild all six binaries after changing it, then run the Go tests and validate this Skill. End-user execution must continue to work without a locally installed runtime.

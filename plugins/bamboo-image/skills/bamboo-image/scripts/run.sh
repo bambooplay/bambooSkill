@@ -12,6 +12,12 @@ case "$OS_NAME:$ARCH_NAME" in
   Darwin:x86_64|Darwin:amd64)
     BINARY="$SCRIPT_DIR/bin/bamboo-image-darwin-amd64"
     ;;
+  Linux:arm64|Linux:aarch64)
+    BINARY="$SCRIPT_DIR/bin/bamboo-image-linux-arm64"
+    ;;
+  Linux:x86_64|Linux:amd64)
+    BINARY="$SCRIPT_DIR/bin/bamboo-image-linux-amd64"
+    ;;
   MINGW*:x86_64|MSYS*:x86_64|CYGWIN*:x86_64)
     BINARY="$SCRIPT_DIR/bin/bamboo-image-windows-amd64.exe"
     ;;
