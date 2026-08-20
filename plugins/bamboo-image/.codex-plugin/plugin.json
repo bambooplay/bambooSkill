@@ -1,6 +1,6 @@
 {
   "name": "bamboo-image",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "Generate and edit images with the Zhuziplay Bamboo Canvas service.",
   "author": {
     "name": "Zhuziplay"

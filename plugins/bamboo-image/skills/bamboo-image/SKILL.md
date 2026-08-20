@@ -44,6 +44,8 @@ If authentication is missing, tell the user to create an API key from the Bamboo
 
 Read [references/models.md](references/models.md) when choosing a non-default model or model-specific parameters. When the user directly specifies `Nanobanana 2`, `Nano Banana 2 Lite`, `Nanobanana Pro`, or a documented spacing/capitalization variant, normalize it using the alias table before creating the request. Write only the exact API model ID into the JSON. Do not ask the user to provide the ID, and do not guess unrecognized model names.
 
+For image generation and prompt-driven edits, read [references/prompting.md](references/prompting.md) before writing the request JSON. It explains how to preserve the user's intent, structure a useful prompt, label reference-image roles, and state edit invariants. When a concrete starting point would help for a common asset or edit type, also read [references/prompt-recipes.md](references/prompt-recipes.md). Treat those recipes as examples, not permission to invent content the user did not request. Skip both prompt references for models whose prompt is ignored, such as `RMBG-2.0` and `Qwen-Image-Layered`.
+
 Defaults:
 
 - `model`: `gemini-3.1-flash-image-preview`
@@ -54,6 +56,8 @@ Defaults:
 - polling timeout: 1200 seconds
 
 Reference images can be absolute local paths or `http`/`https` URLs. For a Codex image attachment, use the real local attachment path exposed in the conversation. If no usable local path is available, ask the user to save the attachment in the workspace or provide its absolute path; never invent a path. The CLI uploads local files automatically and passes remote URLs through unchanged.
+
+Keep execution controls out of the prompt when the request schema has a dedicated field for them. Put the model, aspect ratio, resolution, fixed pixel size, thinking level, layer count, and Midjourney controls in JSON. Within the prompt, describe only their visual consequence when that adds information, such as `wide website hero with room for copy`.
 
 Create a UTF-8 JSON request file with a filesystem editing tool. Do not interpolate the user's prompt into a shell command. Use this shape:
 
